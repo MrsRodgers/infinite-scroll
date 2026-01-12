@@ -1,18 +1,38 @@
 <!DOCTYPE html>
 
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Infinite Scroll</title>
-    <link rel="icon" type="image/svg" href="public/resources/icons/camera.svg" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Picsum - Infinite Scroll</title>
     <link
+      rel="icon"
+      type="image/svg"
+      href="public/resources/icons/camera.svg"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     />
     <link rel="stylesheet" href="style.css" />
-</head>
-<body>
-        <script src="script.js"></script>
-</body>
+  </head>
+  <body>
+    <div class="header-container">
+      <h1>Picsum API - Infinite Scroll</h1>
+    </div>
+    <div class="loading-container" id="loading-container" hidden>
+      <img src="public/resources/icons/spinning-dots.svg" alt="loading" />
+    </div>
+    <div class="image-container" id="image-container"></div>
+    <div id="error-overlay" class="overlay" hidden>
+      <div id="popup" class="popup" hidden>
+        <h2 class="popup-header">Error</h2>
+        <p id="error-message" class="popup-text"></p>
+        <button id="error-button" class="popup-button">Close</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
 </html>
